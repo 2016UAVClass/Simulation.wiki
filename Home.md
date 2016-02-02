@@ -1,1 +1,1 @@
-Welcome to the Simulation wiki!
+Simulation team liaisons are Alan (platform), Amy (mechanism), Josh (sensing). They will update respective teams on the status of our simulation environment and ensure that mutual understanding of our goals is maintained.
